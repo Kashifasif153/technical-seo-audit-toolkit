@@ -1,0 +1,4 @@
+ID,Priority,Section,Issue,URL / Page,Evidence,Owner,Status,Notes
+1,P0,Crawlability,Example: key service page returns 404,https://example.com/service-page,Screaming Frog crawl 2026-12-01,,Open,
+2,P1,Indexability,Example: valuable page excluded as Crawled - currently not indexed,https://example.com/guide,GSC Pages report,,Open,
+3,P1,Canonicalization,Example: canonical points to redirecting URL,https://example.com/old-page,Screaming Frog canonical report,,Open,
